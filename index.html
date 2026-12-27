@@ -529,6 +529,16 @@ footer {
   background: linear-gradient(135deg, rgba(216,206,244,0.2), rgba(192,216,244,0.2));
 }
 
+.demo-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin: 1.25rem 0 0.5rem; }
+.demo-videos.single { grid-template-columns: minmax(0, 360px); }
+.demo-videos figure { margin: 0; }
+.demo-videos video {
+  width: 100%; display: block; background: #2a2540;
+  border: 2px solid var(--lavender-mid); border-radius: 6px;
+  box-shadow: 3px 3px 0 rgba(168,144,216,0.35);
+}
+.demo-videos figcaption { font-size: 0.8rem; color: var(--ink3); margin-top: 0.5rem; line-height: 1.45; }
+
 /* ===== PIXEL POPUP WINDOW ===== */
 .px-popup {
   margin-bottom: 1.5rem;
@@ -1355,6 +1365,70 @@ function px(name, style='') {
     </div>
     <div style="margin-top:2.5rem">
 
+      <!-- E-PUCK2 RHYTHM FOLLOWING -->
+      <div class="project-card">
+        <div class="project-accent" style="background:linear-gradient(90deg,var(--sage-mid),var(--lavender-mid))"></div>
+        <div class="project-header" onclick="toggleProject('epuckbeat')">
+          <div class="project-header-left">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.5rem;flex-wrap:wrap">
+              <span class="tag">Rhythm synchronization</span>
+              <span class="tag sage">Beat tracking</span>
+              <span class="tag rose">Embodied cognition</span>
+              <span class="tag sky">Robotics</span>
+            </div>
+            <h3>Entraining an e-puck2 to Novel 8-bit Music</h3>
+            <p style="font-size:0.87rem;color:var(--ink3);margin-top:0.25rem">Can an e-puck2 robot find the beat of a song it has never heard before, and move in time with it?</p>
+          </div>
+          <div class="project-header-right" id="epuckbeat-arrow">▾</div>
+        </div>
+        <div class="project-body" id="epuckbeat-body">
+          <div class="px-popup" style="--popup-border:#90c8a8;--popup-bar:var(--sage);--popup-shadow:rgba(144,200,168,0.35)">
+            <div class="px-popup-bar">
+              <div class="px-popup-title">&#9632; system message</div>
+              <div class="px-popup-btns">
+                <div class="px-popup-btn">_</div>
+                <div class="px-popup-btn">&#9633;</div>
+                <div class="px-popup-btn">&#x2715;</div>
+              </div>
+            </div>
+            <div class="px-popup-body">
+              <p><strong>The challenge:</strong> People tap along to music without being told the tempo, the meter, or where the downbeat falls. Can a small robot with limited computing power do the same, with no prior knowledge of a new song?</p>
+            </div>
+          </div>
+          <p>The robot listens to a song, works out the beat and the downbeat as it goes, and beeps, flashes its lights, and sways about 5&deg; to each side in time. A small neural network spots beats and downbeats in the audio, and an onset detector pins down their timing. These events update a sparse-updating cognitive model of rhythmic synchronization that I developed. The model predicts when the next beat will arrive, which allows the robot to decide in real time when to act rather than react after the fact.</p>
+          <p>In the demo videos, the robot listens to songs it has never heard. After a few seconds, it starts beeping and flashing its lights steadily in time with the music.</p>
+          <div class="demo-videos">
+            <figure>
+              <video controls playsinline preload="metadata" poster="videos/epuck-rhythm-merry-christmas-bluetooth.jpg">
+                <source src="videos/epuck-rhythm-merry-christmas-bluetooth.mp4" type="video/mp4">
+              </video>
+              <figcaption>Listening over Bluetooth. The robot starts beeping a few seconds in.</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline preload="metadata" poster="videos/epuck-rhythm-jingle-bells.jpg">
+                <source src="videos/epuck-rhythm-jingle-bells.mp4" type="video/mp4">
+              </video>
+              <figcaption>Keeping a steady beat to a song it has never heard.</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline preload="metadata" poster="videos/epuck-rhythm-centuries.jpg">
+                <source src="videos/epuck-rhythm-centuries.mp4" type="video/mp4">
+              </video>
+              <figcaption>Another new song, a faster tempo.</figcaption>
+            </figure>
+          </div>
+          <div class="key-questions">
+            <h3 style="margin-bottom:0.75rem">Key questions</h3>
+            <div class="key-q"><span class="q-mark">?</span><span>Can a robot find the beat in music it has never heard, using only its own microphone?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Does a model of human synchronization still work with a real body under environmental noise?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Can the robot predict the next beat well enough to act on time?</span></div>
+          </div>
+          <div class="project-links">
+            <span style="font-size:0.87rem;color:var(--ink3)">Code: not public yet, <a href="mailto:yaninw1@uci.edu" style="color:var(--ink2);text-decoration:underline">get in touch</a></span>
+          </div>
+        </div>
+      </div>
+
       <!-- SYNCOFLY -->
       <div class="project-card">
         <div class="project-accent" style="background:linear-gradient(90deg,var(--lavender-mid),var(--sky-mid))"></div>
@@ -1531,6 +1605,58 @@ function px(name, style='') {
           </div>
           <div class="project-links">
             <a class="btn btn-outline" href="https://docs.google.com/presentation/d/1YKxSARtiSjjzZw6DtKNBjaLhoOhax9aGMgzPum2gKBQ/edit?usp=sharing" target="_blank"><span id="pl-gh4"></span> 3rd Year Public Talk</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- E-PUCK2 AUDIO TOOLBOX -->
+      <div class="project-card">
+        <div class="project-accent" style="background:linear-gradient(90deg,var(--sky-mid),var(--lavender-mid))"></div>
+        <div class="project-header" onclick="toggleProject('epuckaudio')">
+          <div class="project-header-left">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.5rem;flex-wrap:wrap">
+              <span class="tag sky">Robotics</span>
+              <span class="tag">Audio</span>
+              <span class="tag sage">Firmware</span>
+              <span class="tag rose">Signal processing</span>
+            </div>
+            <h3>e-puck2 Audio Toolbox: Programmable Auditory Processing Toolbox for a Tiny Robot</h3>
+            <p style="font-size:0.87rem;color:var(--ink3);margin-top:0.25rem">Firmware and Python tools that let an e-puck2 play precisely timed sounds and hear pitch in real time</p>
+          </div>
+          <div class="project-header-right" id="epuckaudio-arrow">▾</div>
+        </div>
+        <div class="project-body" id="epuckaudio-body">
+          <div class="px-popup" style="--popup-border:#88b8e0;--popup-bar:var(--sky);--popup-shadow:rgba(136,184,224,0.35)">
+            <div class="px-popup-bar">
+              <div class="px-popup-title">&#9632; system message</div>
+              <div class="px-popup-btns">
+                <div class="px-popup-btn">_</div>
+                <div class="px-popup-btn">&#9633;</div>
+                <div class="px-popup-btn">&#x2715;</div>
+              </div>
+            </div>
+            <div class="px-popup-body">
+              <p><strong>The problem:</strong> The e-puck2 is a small, affordable research robot, but its factory firmware plays only a few built-in sounds, and its microphones report only loudness. Can I turn it into a proper instrument for studying how groups of agents listen to each other and keep time?</p>
+            </div>
+          </div>
+          <p>I extended the robot's firmware and wrote a Python library around it. Connected to a laptop, the robot plays tones, sweeps, melodies, or any pitch contour you can describe. It also analyzes what its four microphones hear on board and reports the loudest frequency, the pitch, and the level for each microphone.</p>
+          <p>It works over both USB and Bluetooth. Several robots can work together over Bluetooth and start a sound within a few milliseconds of each other (2&ndash;4 ms in my tests).</p>
+          <div class="demo-videos single">
+            <figure>
+              <video controls playsinline preload="metadata" poster="videos/epuck-audio-three-pucks-setup.jpg">
+                <source src="videos/epuck-audio-three-pucks-setup.mp4" type="video/mp4">
+              </video>
+              <figcaption>Setup: connecting one computer to three pucks over Bluetooth. The three pucks passed the synchronized-start test.</figcaption>
+            </figure>
+          </div>
+          <div class="key-questions">
+            <h3 style="margin-bottom:0.75rem">Key questions</h3>
+            <div class="key-q"><span class="q-mark">?</span><span>How precise can sound timing get on a small, affordable robot?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Can several robots listen and answer each other in real time?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Can four tiny microphones reliably process what the robot hears in real time?</span></div>
+          </div>
+          <div class="project-links">
+            <span style="font-size:0.87rem;color:var(--ink3)">Code: not public yet, <a href="mailto:yaninw1@uci.edu" style="color:var(--ink2);text-decoration:underline">get in touch</a> if you'd like to hear more</span>
           </div>
         </div>
       </div>
