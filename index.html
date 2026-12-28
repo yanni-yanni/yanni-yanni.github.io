@@ -1376,58 +1376,6 @@ function px(name, style='') {
     </div>
     <div style="margin-top:2.5rem">
 
-      <!-- E-PUCK2 AUDIO TOOLBOX -->
-      <div class="project-card">
-        <div class="project-accent" style="background:linear-gradient(90deg,var(--sky-mid),var(--lavender-mid))"></div>
-        <div class="project-header" onclick="toggleProject('epuckaudio')">
-          <div class="project-header-left">
-            <div style="display:flex;gap:0.5rem;margin-bottom:0.5rem;flex-wrap:wrap">
-              <span class="tag sky">Robotics</span>
-              <span class="tag">Audio</span>
-              <span class="tag sage">Firmware</span>
-              <span class="tag rose">Signal processing</span>
-            </div>
-            <h3>e-puck2 Audio Toolbox: Programmable Auditory Processing Toolbox for a Tiny Robot</h3>
-            <p style="font-size:0.87rem;color:var(--ink3);margin-top:0.25rem">Firmware and Python tools that let an e-puck2 play precisely timed sounds and hear pitch in real time</p>
-          </div>
-          <div class="project-header-right" id="epuckaudio-arrow">▾</div>
-        </div>
-        <div class="project-body" id="epuckaudio-body">
-          <div class="px-popup" style="--popup-border:#88b8e0;--popup-bar:var(--sky);--popup-shadow:rgba(136,184,224,0.35)">
-            <div class="px-popup-bar">
-              <div class="px-popup-title">&#9632; system message</div>
-              <div class="px-popup-btns">
-                <div class="px-popup-btn">_</div>
-                <div class="px-popup-btn">&#9633;</div>
-                <div class="px-popup-btn">&#x2715;</div>
-              </div>
-            </div>
-            <div class="px-popup-body">
-              <p><strong>The problem:</strong> The e-puck2 is a small, affordable research robot, but its factory firmware plays only a few built-in sounds, and its microphones report only loudness. Can I turn it into a proper instrument for studying how groups of agents listen to each other and keep time?</p>
-            </div>
-          </div>
-          <p>I extended the robot's firmware and wrote a Python library around it. Connected to a laptop, the robot plays tones, sweeps, melodies, or any pitch contour you can describe. It also analyzes what its four microphones hear on board and reports the loudest frequency, the pitch, and the level for each microphone.</p>
-          <p>It works over both USB and Bluetooth. Several robots can work together over Bluetooth and start a sound within a few milliseconds of each other (2&ndash;4 ms in my tests).</p>
-          <div class="demo-videos single">
-            <figure>
-              <video controls playsinline preload="metadata" poster="videos/epuck-audio-three-pucks-setup.jpg">
-                <source src="videos/epuck-audio-three-pucks-setup.mp4" type="video/mp4">
-              </video>
-              <figcaption>Setup: connecting one computer to three pucks over Bluetooth. The three pucks passed the synchronized-start test.</figcaption>
-            </figure>
-          </div>
-          <div class="key-questions">
-            <h3 style="margin-bottom:0.75rem">Key questions</h3>
-            <div class="key-q"><span class="q-mark">?</span><span>How precise can sound timing get on a small, affordable robot?</span></div>
-            <div class="key-q"><span class="q-mark">?</span><span>Can several robots listen and answer each other in real time?</span></div>
-            <div class="key-q"><span class="q-mark">?</span><span>Can four tiny microphones reliably process what the robot hears in real time?</span></div>
-          </div>
-          <div class="project-links">
-            <span style="font-size:0.87rem;color:var(--ink3)">Code: not public yet, <a href="mailto:yaninw1@uci.edu" style="color:var(--ink2);text-decoration:underline">get in touch</a> if you'd like to hear more</span>
-          </div>
-        </div>
-      </div>
-
       <!-- E-PUCK2 RHYTHM FOLLOWING -->
       <div class="project-card">
         <div class="project-accent" style="background:linear-gradient(90deg,var(--sage-mid),var(--lavender-mid))"></div>
@@ -1488,6 +1436,58 @@ function px(name, style='') {
           </div>
           <div class="project-links">
             <span style="font-size:0.87rem;color:var(--ink3)">Code: not public yet, <a href="mailto:yaninw1@uci.edu" style="color:var(--ink2);text-decoration:underline">get in touch</a></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- E-PUCK2 AUDIO TOOLBOX -->
+      <div class="project-card">
+        <div class="project-accent" style="background:linear-gradient(90deg,var(--sky-mid),var(--lavender-mid))"></div>
+        <div class="project-header" onclick="toggleProject('epuckaudio')">
+          <div class="project-header-left">
+            <div style="display:flex;gap:0.5rem;margin-bottom:0.5rem;flex-wrap:wrap">
+              <span class="tag sky">Robotics</span>
+              <span class="tag">Audio</span>
+              <span class="tag sage">Firmware</span>
+              <span class="tag rose">Signal processing</span>
+            </div>
+            <h3>e-puck2 Audio Toolbox: Programmable Auditory Processing Toolbox for a Tiny Robot</h3>
+            <p style="font-size:0.87rem;color:var(--ink3);margin-top:0.25rem">Firmware and Python tools that let an e-puck2 play precisely timed sounds and hear pitch in real time</p>
+          </div>
+          <div class="project-header-right" id="epuckaudio-arrow">▾</div>
+        </div>
+        <div class="project-body" id="epuckaudio-body">
+          <div class="px-popup" style="--popup-border:#88b8e0;--popup-bar:var(--sky);--popup-shadow:rgba(136,184,224,0.35)">
+            <div class="px-popup-bar">
+              <div class="px-popup-title">&#9632; system message</div>
+              <div class="px-popup-btns">
+                <div class="px-popup-btn">_</div>
+                <div class="px-popup-btn">&#9633;</div>
+                <div class="px-popup-btn">&#x2715;</div>
+              </div>
+            </div>
+            <div class="px-popup-body">
+              <p><strong>The problem:</strong> The e-puck2 is a small, affordable research robot, but its factory firmware plays only a few built-in sounds, and its microphones report only loudness. Can I turn it into a proper instrument for studying how groups of agents listen to each other and keep time?</p>
+            </div>
+          </div>
+          <p>I extended the robot's firmware and wrote a Python library around it. Connected to a laptop, the robot plays tones, sweeps, melodies, or any pitch contour you can describe. It also analyzes what its four microphones hear on board and reports the loudest frequency, the pitch, and the level for each microphone.</p>
+          <p>It works over both USB and Bluetooth. Several robots can work together over Bluetooth and start a sound within a few milliseconds of each other (2&ndash;4 ms in my tests).</p>
+          <div class="demo-videos single">
+            <figure>
+              <video controls playsinline preload="metadata" poster="videos/epuck-audio-three-pucks-setup.jpg">
+                <source src="videos/epuck-audio-three-pucks-setup.mp4" type="video/mp4">
+              </video>
+              <figcaption>Setup: connecting one computer to three pucks over Bluetooth. The three pucks passed the synchronized-start test.</figcaption>
+            </figure>
+          </div>
+          <div class="key-questions">
+            <h3 style="margin-bottom:0.75rem">Key questions</h3>
+            <div class="key-q"><span class="q-mark">?</span><span>How precise can sound timing get on a small, affordable robot?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Can several robots listen and answer each other in real time?</span></div>
+            <div class="key-q"><span class="q-mark">?</span><span>Can four tiny microphones reliably process what the robot hears in real time?</span></div>
+          </div>
+          <div class="project-links">
+            <span style="font-size:0.87rem;color:var(--ink3)">Code: not public yet, <a href="mailto:yaninw1@uci.edu" style="color:var(--ink2);text-decoration:underline">get in touch</a> if you'd like to hear more</span>
           </div>
         </div>
       </div>
